@@ -19,4 +19,5 @@ The internship presentation shows two example outputs. In the above-threshold ca
 
 ## Repository contents
 
-This repository contains a design overview. Firmware, schematics, and output captures are pending source review and attribution.
+- [System design](docs/system-design.md) — block diagram, signal paths, and circuit interfaces.
+- [Noise threshold examples](docs/example-outputs.md) — console captures of the above-threshold and below-threshold cases.
